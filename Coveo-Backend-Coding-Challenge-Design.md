@@ -1,16 +1,16 @@
 ## Summary 
 This was my implementation of the Coveo Backend Coding Challenge. The main goal was to create this API as if it were to be maintained and built upon in the future. This means organization, documentation, and ease of understandability are highly regarded. These are the technologies I used.
 
-NodeJS — For writing Javascript server-side applications
-Express — A NodeJS framework
-PostgreSQL — An open source object-relational database
-Sequelize — An ORM(Object Relational Mapping) of PostreSQL
-Travis —A continuous integration service for Testing Applications
-Coveralls — A web service to help you track your code coverage over time.
-Code Climate — Provides automated code review for maintainability and test coverage.
-Babel — To convert ES6 javascript code to ES5
-Winston - A logging library for NodeJS
-ES-Doc - Auto generation of indexable documentation
+NodeJS — For writing Javascript server-side applications <br>
+Express — A NodeJS framework <br>
+PostgreSQL — An open source object-relational database <br>
+Sequelize — An ORM(Object Relational Mapping) of PostreSQL <br>
+Travis —A continuous integration service for Testing Applications <br>
+Coveralls — A web service to help you track your code coverage over time. <br>
+Code Climate — Provides automated code review for maintainability and test coverage. <br>
+Babel — To convert ES6 javascript code to ES5 <br>
+Winston — A logging library for NodeJS <br>
+ES-Doc — Auto generation of indexable documentation <br>
 
 ## The database
 I only stored the following columns since they were the only ones useful to search against : name, country, admin1, latitude, longitude, population.
