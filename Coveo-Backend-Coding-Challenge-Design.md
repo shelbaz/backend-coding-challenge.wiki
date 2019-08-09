@@ -29,7 +29,8 @@ The admin1 column represented the 2 letter state or province, but in the case of
 ## Query
 All query parameters are optional except for the search term 'q'
 
-##Scoring 
+## Scoring 
+
 I base my scoring on 3 criteria. 
 
 1) How close the lat long coordinate given is to the known coordinates of the potential city match. This is calculated using the Haversine formula. The logic being the closer you are to the search, the more likely it is. I then take the inverse of the distance to get a decimal between 0-1 that is larger when the distance is small.
